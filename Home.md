@@ -1,0 +1,1 @@
+Primera entrada de la wiki
