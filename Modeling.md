@@ -63,6 +63,42 @@ This is how it looks like in the initial model the distribution of the electroni
 
 In this model of FreeCAD we also added the cylinders at the lateral side that simulates the holes for the cables that goes to the arms, and also we added the shell tap, that is a simple rectangle with 4 cylindrical holes for the screws.
 
+This initial model had a total weight of 150g, that were a little more than the weight expected for it.
+
+### Readjusts and final model
+In order to reduce the weight of the shell, We created a new model for the angle configurable system, reducing the radius of both the rod and the static tube so it fits better in the lateral walls:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/segunda-version-brazos-reducidos.png" alt="Reduced arms shell model" width="800" height="600">
+</p>
+<p align="center">
+  <em>Initial distribution of components</em>
+</p>
+
+We also reduced the walls thickness to 3mm, and the floor thickness was also reduced from 5mm to 3mm, after testing that walls of 2-3mm could also have a good resistance to hypothetical crashes or accidents.
+
+During the new design modeling, we also changed the idea of using an Urduino UNO and decided to change to Arduino Mega due to its advantages in the software programming and problem handling with the components. Due to this change, we also changed the Arduino case due to the new dimensions of the Mega model, and also re-distributed a little bit the components. Another minor changes, such as errors of dimensions in screws, etc... were repaired.
+
+Here is the final distribution of the shell:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/nueva-dis-int.png" alt="Reduced arms shell model" width="800" height="600">
+</p>
+<p align="center">
+  <em>Final distribution of components</em>
+</p>
+
+The blue body represents the Arduino MEGA, the green one the RC reciever. The red body represents the LIPO Battery, and the yellow one the Power Distribution Board.
+
+After this changes, we reduced 1/3 of the total weight of the shell (from 150g to 100g). Here is the final aspect of the shell closed:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/final-shell-closed.png" alt="Reduced arms shell model" width="800" height="600">
+</p>
+<p align="center">
+  <em>Final Shell Model</em>
+</p>
+
 
 
 
