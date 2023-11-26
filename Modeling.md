@@ -106,7 +106,18 @@ In [this directory](https://github.com/Adrimapo/Mecatronica-proyecto/tree/shell/
 ### Final resume of weights
 Here is the table of weights of all the components of the shell and its components:
 
-
-
-
-
+| Component              | Weight       
+|-----------------------|------------------|
+| Shell (without tap)   | 100g             |
+| Shell tap             | 12g              |
+| PDB-XT60              | 11g              | 
+| PDB-XT60 Case         | 4g               |
+| XT30 to XT60 adapter  | 10g              | 
+| Arduino Mega          | 36g              | 
+| Arduino Mega case     | 8g               | 
+| Lipo Battery          | 75g              | 
+| Lipo Case             | 2g               |
+| RC Reciever           | 10g              |
+|-----------------------|------------------|
+| Total:                | 268g             |
+|-----------------------|------------------|
