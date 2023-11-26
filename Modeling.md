@@ -120,4 +120,5 @@ Here is the table of weights of all the components of the shell and its componen
 | RC Reciever           | 10g              |
 |_______________________|__________________|
 | Total:                | 268g             |
-|_______________________|__________________|
+
+---
