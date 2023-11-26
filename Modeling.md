@@ -18,6 +18,15 @@ As the amphibious robot is going to be propelled by water propellers in order to
 3. **Robutness**: The mechanical structure of the robot should allow a different angle for the propellers to allow different configurations depending on the terrain (ground, water, mud) and velocity (repose, low, medium, high).
 4. **Operability**: Communications The materials and mechanical structural form can not block the communication between the robot and the operator.
 
+## Shell Modeling
+The shell is considered the robot brain covering. Is the main and central mechanical part of the robot. It contains all the main electronic devices and components, and its center is the mass center of the full robot.
+
+### First Idea
+The initial model of the shell was a quadrangular prism. Taking in consider the dimensions of the electronic devices and also the potential future addition of others sensors, we created a model of **100x180x45cm **. The initial thickness of the walls of this prism were around 10mm, as we wanted to ensure the hardness of the shell in case of some impacts during its movement:
+
+
+
+
 
 
 
