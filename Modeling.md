@@ -109,16 +109,19 @@ Here is the table of weights of all the components of the shell and its componen
 | Component              | Weight       
 |-----------------------|------------------|
 | Shell (without tap)   | 100g             |
-| Shell tap             | 12g              |
+| Shell tap             | ~12g             |
 | PDB-XT60              | 11g              | 
 | PDB-XT60 Case         | 4g               |
 | XT30 to XT60 adapter  | 10g              | 
 | Arduino Mega          | 36g              | 
-| Arduino Mega case     | 8g               | 
+| Arduino Mega case     | ~8g              | 
 | Lipo Battery          | 75g              | 
-| Lipo Case             | 2g               |
-| RC Reciever           | 10g              |
+| Lipo Case             | ~2g              |
+| RC Reciever           | ~10g             |
+| M3 20mm Screw (x4)    | ~1.75g (x4) = 7g |
+| M3 10mm Scew (x4)     | ~0.75g (x4) = 3g |
+| M3 4mm Screw (x2)     1 ~0.5g (x2) = 1g  |
 |_______________________|__________________|
-| Total:                | 268g             |
+| Total:                | 279g             |
 
 ---
