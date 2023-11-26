@@ -72,7 +72,7 @@ In order to reduce the weight of the shell, We created a new model for the angle
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/segunda-version-brazos-reducidos.png" alt="Reduced arms shell model" width="800" height="600">
 </p>
 <p align="center">
-  <em>Initial distribution of components</em>
+  <em>Reduced arms model</em>
 </p>
 
 We also reduced the walls thickness to 3mm, and the floor thickness was also reduced from 5mm to 3mm, after testing that walls of 2-3mm could also have a good resistance to hypothetical crashes or accidents.
