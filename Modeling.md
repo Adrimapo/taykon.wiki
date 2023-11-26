@@ -55,7 +55,7 @@ For the LIPO Battery we must be really carefully that it is correctly fitted som
 This is how it looks like in the initial model the distribution of the electronic devices:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/primera-version-brazos-grandes.png" alt="Concepto inicial de carcasa" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/distribucion-interior.png" alt="Concepto inicial de carcasa" width="800" height="600">
 </p>
 <p align="center">
   <em>Initial distribution of components</em>
