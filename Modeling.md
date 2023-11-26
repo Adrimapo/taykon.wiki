@@ -47,6 +47,7 @@ The electronic devices that the shell contains are the following ones:
 2. Lipo Battery of 1350 mAh (73x35x17mm).
 3. PDB-XT60 Power Distribution Board (52x36x3mm).
 4. RC Reciever (42x24x2mm).
+5. XT30 to XT60 adapter (To connect the battery to the PDB, no dimensions need to consider).
 
 As the space is limited, we need to distribute the components as all fits in the shell. For the Power Distribution Board and Arduino, we used model cases for them to fit them properly, and then are glued in the shell's floor.
 
@@ -98,6 +99,12 @@ After this changes, we reduced 1/3 of the total weight of the shell (from 150g t
 <p align="center">
   <em>Final Shell Model</em>
 </p>
+
+### Dimensions and Blueprints
+In [this directory](https://github.com/Adrimapo/Mecatronica-proyecto/tree/shell/planos) you can find the blueprints with the dimensions of the final shell model, as well as the Arduino Mega case and the Lipo Battery container. For the PDB case we used a free-model we found in thingiverse (see link in bibliograpy).
+
+### Final resume of weights
+Here is the table of weights of all the components of the shell and its components:
 
 
 
