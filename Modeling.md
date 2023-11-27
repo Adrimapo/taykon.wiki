@@ -122,6 +122,6 @@ Here is the **table of weights** of all the components of the shell and its comp
 | M3 10mm Scew (x4)     | ~0.75g (x4) = 3g |
 | M3 4mm Screw (x2)     | ~0.5g (x2) = 1g  |
 |_______________________|__________________|
-| Total:                | 279g             |
+| **Total**:                | 279g             |
 
 ---
