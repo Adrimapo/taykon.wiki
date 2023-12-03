@@ -4,8 +4,8 @@
 * [Introduction](#introduction)
 * [Physics](#physics)
 * [Floating Tanks](#floating-tanks)
-* [Floating Tanks Fastening Modeling](#floating-fastening)
-* [Shell waterproof and cable isolation from water](#waterproof)
+* [Floating Tanks fastening modeling](#floating-tanks-fastening-modeling)
+* [Shell waterproof and cable isolation](#shell-waterproof-and-cable-isolation)
 * [Links](#links)
 ---
 
@@ -15,8 +15,8 @@
 
 ## Floating Tanks
 
-## Floating Tanks Fastening Modeling
+## Floating Tanks fastening modeling
 
-## Shell waterproof and cable isolation from water
+## Shell waterproof and cable isolation
 
 ## Links
