@@ -42,6 +42,6 @@ As many other materials, PLA absorbs humidity and water with time, loosing its i
 
 * Waterproof Sprays: There are waterproof sprays designed to protect porous materials like PLA.
 
-Even if applying any of this tips to ensure a waterproof material for the robot, we have to keep in mind that the shell has two holes for the cables that goes from the shell to the robot arms, so the robot is not 100% waterproof (splash during the movement of the robot in water can damage the electronic inside the shell). A solution for this problem is to apply water-proving liquid rubber around the shell holes to ensure there is totally covered.
+Even if applying any of this tips to ensure a waterproof material for the robot, we have to keep in mind that the shell has two holes for the cables that goes from the shell to the robot arms, so the robot is not 100% waterproof (splash during the movement of the robot in water can damage the electronic inside the shell). A solution for this problem is to apply water-proving liquid rubber around the shell holes to ensure is it totally covered.
 
 ## Links
