@@ -10,8 +10,19 @@
 ---
 
 ## Introduction
+The designed amphibious robot was initially intended to be able to swim and move by water using his horizontal propellers, hovering trough the water surface in a considerable high-speed thanks to his brush-less motors. But there is a couple of difficulties in modeling arises, mainly due to the unknown behavior of the water flow along the propellers of the robot, as they are partially submerged, depending on his angle arm-configuration and speed.
 
 ## Physics
+The physics involved in the motion of the robot are the responsible of the buoyancy of the robot, both in rest and in movement.
+
+### Buoyancy in rest
+The robot should be able to float in the water even in rest (propellers do not spin). In this case, we have the gravity force pushing down the robot to the center of the Earth. This force is given by F(gravity) = m*g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s².
+
+The buoyancy force is a force with contrary direction to the gravity force. It is given by the formula F(buoyancy)= rho*V*g, where rho is the water density (997kg/m³). Therefore, we need a balance between that 2 forces to maintain the robot in float: F(gravity) = F(buoyancy).
+
+If we consider that our robot can have a range about 400-500 grams (depending on the additional sensors inside the shell, errors in calculations, etc...), and we substitute in the formula, we have: rho*V = m. Knowing the robot mass (m) and water density(rho), we get that we need a Volume equal to the robot mass (between 0.4 and 0.5 liters).
+
+In other words, we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float.
 
 ## Floating Tanks
 
