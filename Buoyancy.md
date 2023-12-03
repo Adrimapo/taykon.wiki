@@ -22,7 +22,10 @@ The buoyancy force is a force with contrary direction to the gravity force. It i
 
 If we consider that our robot can have a range about 400-500 grams (depending on the additional sensors inside the shell, errors in calculations, etc...), and we substitute in the formula, we have: rho*V = m. Knowing the robot mass (m) and water density(rho), we get that we need a Volume equal to the robot mass (between 0.4 and 0.5 liters).
 
-In other words, we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float.
+In other words, we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float. However, we must consider also that there's air inside the robot shell and also contributes to the buoyancy of the robot.
+
+### Buoyancy in movement
+The buoyancy of the robot in movement its achieved by the lift force, F(lift), created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area).
 
 ## Floating Tanks
 
