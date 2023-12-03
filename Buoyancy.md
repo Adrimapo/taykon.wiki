@@ -34,12 +34,12 @@ The buoyancy of the robot in movement its achieved by the lift force, F(lift), c
 ## Shell waterproof and cable isolation
 As many other materials, PLA absorbs humidity and water with time, loosing its impermeability. However, there is a variety of ways to deal with this issue:
 
-* Epoxy or Clear Resin: Applying a layer of epoxy or clear resin to the printed piece can seal it and make it waterproof. This method provides a durable and transparent coating.
+* Epoxy or Clear Resin: Applying a layer of epoxy or clear resin to the shell can seal it and make it waterproof. This method provides a durable and transparent coating.
 
-* Sealing Paints: Some sealing paints, such as acrylic sealing paints, can provide a protective layer that helps make the piece waterproof. Apply several layers to ensure that all areas are covered.
+* Sealing Paints: Some sealing paints, such as acrylic sealing paints, can provide a protective layer that helps make the robot waterproof. 
 
-* Lacquers or Varnishes: Waterproof lacquers or varnishes can be applied to the piece to create a protective barrier. Make sure to use products that are safe for plastics and adhere well to PLA.
+* Lacquers or Varnishes: Waterproof lacquers or varnishes can be applied to the robot to create a protective barrier. Make sure to use products that are safe for plastics and adhere well to PLA.
 
-* Waterproof Sprays: There are waterproof sprays designed to protect porous materials. You can try a waterproof spray suitable for plastics.
+* Waterproof Sprays: There are waterproof sprays designed to protect porous materials like PLA.
 
 ## Links
