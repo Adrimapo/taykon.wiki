@@ -125,3 +125,6 @@ Here is the **table of weights** of the shell and its components:
 | **Total**:            | **279g**             |
 
 ---
+## Links
+[PDB FreeCAD model](https://www.thingiverse.com/thing:3068687)
+
