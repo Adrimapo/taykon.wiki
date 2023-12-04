@@ -15,6 +15,9 @@ The designed amphibious robot was initially intended to be able to swim and move
 ## Physics
 The physics involved in the motion of the robot are the responsible of the buoyancy of the robot, both in rest and in movement.
 
+### Buoyancy in movement
+The buoyancy of the robot in movement its achieved by the lift force, F(lift), created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area).
+
 ### Buoyancy in rest
 The robot should be able to float in the water even in rest (propellers do not spin). In this case, we have the gravity force pushing down the robot to the center of the Earth. This force is given by F(gravity) = m*g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s².
 
@@ -24,12 +27,15 @@ If we consider that our robot can have a range about 400-500 grams (depending on
 
 In other words, we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float. However, we must consider also that there's air inside the robot shell and also contributes to the buoyancy of the robot.
 
-### Buoyancy in movement
-The buoyancy of the robot in movement its achieved by the lift force, F(lift), created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area).
-
 ## Floating Tanks
+The floating tanks compartment or chamber is the robot's part that maintains the body in float thanks to the air contained inside. The floating tanks should be allocated under the shell, as it is the mass center and the main part of the robot with electronics that should be on top of the water surface even if propellers are not spinning or there's a problem with them, and we can't move. As the robot configuration allow us to adjust a certain angle with the arms, we could assure the buoyancy of both left and right arms of the robot at certain angle range if the central part of the robot is in float.
+
+In the previous section, we considered that we need between 0.4 and 0.5 liters of some material with a density << water density to maintain the robot in float. The most practical material to use is the air, which density is 1/800 of the air density, so we do not need to purchase any specific material.
+
+Another important characteristic that should have the floating tank is the form. As we are can command high velocities to the robot motors, we need to keep a aerodynamic shape and also a good stability with the water surface. In other words, the floating tanks should not be have a sphere form or irregular shapes.
 
 ## Floating Tanks fastening modeling
+
 
 ## Shell waterproof and cable isolation
 As many other materials, PLA absorbs humidity and water with time, loosing its impermeability. However, there is a variety of ways to deal with this issue:
