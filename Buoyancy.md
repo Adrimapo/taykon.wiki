@@ -54,7 +54,7 @@ The 4 screws are of type M3 and 10mm of large. With this fastening model for the
 Notice that the floating tanks can be chosen as any **generic recipient (cylindrical cosmetic recipients of plastic, some plastic bottles, etc...)** or designed with specific waterproof material and then filled with air and isolated to ensure the buoyancy of the system.
 
 ## Shell waterproof and cable isolation
-As many other materials,** PLA absorbs humidity and water with time, loosing its impermeability**. However, there is a variety of ways to deal with this issue:
+As many other materials, **PLA absorbs humidity and water with time, loosing its impermeability**. However, there is a variety of ways to deal with this issue:
 
 * **Epoxy or Clear Resin**: Applying a layer of epoxy or clear resin to the shell can seal it and make it waterproof. This method provides a durable and transparent coating.
 
