@@ -67,3 +67,6 @@ As many other materials, **PLA absorbs humidity and water with time, loosing its
 Even if applying any of this tips to ensure a waterproof material for the robot, we have to keep in mind that **the shell has two holes for the cables** that goes from the shell to the robot arms, so the robot is not 100% waterproof (splash during the movement of the robot in water can damage the electronic inside the shell). A solution for this problem is to **apply water-proving liquid rubber around the shell holes to ensure is it totally covered**.
 
 ## Links
+[Ships buoyancy](https://letstalkscience.ca/educational-resources/stem-explained/why-do-ships-float)
+[Waterproof 3D print](https://ultimaker.com/learn/how-to-3d-print-waterproof-parts/)
+[Liquid rubber waterproofing](https://diywaterproofing.com.au/pages/about-liquid-rubber-waterproofing)
