@@ -1,6 +1,6 @@
 # Electronics
 
-In this section we will see how all the electronics of our robot have been implemented, which provides it with movement capacity, remote control and an Arduino Uno board which will be programmed later to provide it with intelligence in the ******* section. ADD SOFTWARE SECTION NAME *******
+In this section we will see how all the electronics of our robot have been implemented, which provides it with movement capacity, remote control and an Arduino Uno board which will be programmed later to provide it with intelligence in the [software section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Software).
 
 ## Index
 * [Components List](#components-list)
@@ -96,6 +96,6 @@ The model of our complete system can be seen below:
 <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/f511e623-e407-4669-8082-eaa91195fd95" alt="MotorsControllerEschem" width="1500" />
 </p>
 
-To see the implementation of each of these elements you can visit the [software documentation section](). AÑADIR PAGINA SOFTWARE
+To see the implementation of each of these elements you can visit the [software documentation section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Software).
 
 
