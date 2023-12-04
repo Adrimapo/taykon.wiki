@@ -5,11 +5,10 @@ In this section we will see how all the electronics of our robot have been imple
 ## Index
 * [Components List](#components-list)
 * [Components work](#components-work)
+    * [Energy supply](energy-supply)
     * [RC control system](#rc-control-system)
     * [Motors control](motors-control)
-    * [Energy supply](energy-supply)
     * [Full model](#fuell-model)
-* [Links](#links)
 ---
 ---
 
@@ -32,6 +31,20 @@ In addition to these, since we are working with lipo batteries we will need to b
 ## Components work
 
 Now we gonna explain how the different systems operates, the different tests implement for each one and finally the combination of all of them to form the final electronic system.
+
+### Energy supply
+
+To provide energy to our entire system we will use a lipo battery as we have mentioned in the list of components. The battery will distribute the energy between the different components through a distribution board (**Matek Systems PDB-XT60**). It is important to note that all the connections of this plate have been soldered to ensure the resistance of these.
+
+The following elements will be directly connected to this board:
+- Right ESC: Provides energy to the right brushless motor
+- Left ESC: Provides energy to the left brushless motor
+- Arduino Mega: Provides energy to the main control board.
+
+The radio frequency receiver will receive power directly from the Arduino board.
+
+In the following sections we will see how the different connections work.
+
 
 ### RC control system
 
@@ -64,5 +77,25 @@ Below you can see a diagram of the assembly of the receiving system on our Ardui
 <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/2017976d-7cf1-4ba9-a714-d85e37777afe" alt="RcControllerEschem" width="700" />
 </p>
 
+## Motors control
+
+Since we are using brushless motors we will need to use an **electronic speed controller(ESC)** for each of them to be able to control them from the Arduino. These ESCs receive, on the one hand, enough current to power the motors from the power distribution board and the control power along with the speed signal directly from the board.
+
+The connections of all these elements can be seen below:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/8d75e251-a6a9-4af6-b649-676c6dd0fb2b" alt="MotorsControllerEschem" width="1500" />
+</p>
+
+
+### Full model
+
+The model of our complete system can be seen below:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/f511e623-e407-4669-8082-eaa91195fd95" alt="MotorsControllerEschem" width="1500" />
+</p>
+
+To see the implementation of each of these elements you can visit the [software documentation section](). AÑADIR PAGINA SOFTWARE
 
 
