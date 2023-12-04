@@ -35,7 +35,23 @@ In the previous section, we considered that we need between 0.4 and 0.5 liters o
 Another important characteristic that should have the floating tank is the form. As we are can command high velocities to the robot motors, we need to keep a aerodynamic shape and also a good stability with the water surface. In other words, the floating tanks should not be have a sphere form or irregular shapes.
 
 ## Floating Tanks fastening modeling
+The floating tanks are a set of 3 cylindrical recipients full of air of 22cm of large and 1.5cm of radius. Each of the tanks has a capacity of 155.5cm³ of air, (466.5cm³ in total). This tanks are attached to the robot by a set of 3 semi-circle rings that are screwed in the 4 side ramped pieces of the shell:
 
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/sujeccion-tanques.png" alt="Tanks fastening model" width="600" height="500">
+</p>
+<p align="center">
+  <em>Tanks fastening model</em>
+</p>
+
+The 4 screws are of type M3 and 10mm of large. With this fastening model for the floating tanks, we can easily remove or add it depending if we want our robot to move just in water or just in ground. Here is how the shell looks like with the fastening model and floating tanks:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/carcasa-con-tanques.png" alt="Shell with floating tanks" width="600" height="500">
+</p>
+<p align="center">
+  <em>Shell with floating tanks</em>
+</p>
 
 ## Shell waterproof and cable isolation
 As many other materials, PLA absorbs humidity and water with time, loosing its impermeability. However, there is a variety of ways to deal with this issue:
