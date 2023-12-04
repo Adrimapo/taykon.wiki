@@ -68,5 +68,7 @@ Even if applying any of this tips to ensure a waterproof material for the robot,
 
 ## Links
 [Ships buoyancy](https://letstalkscience.ca/educational-resources/stem-explained/why-do-ships-float)
+
 [Waterproof 3D print](https://ultimaker.com/learn/how-to-3d-print-waterproof-parts/)
+
 [Liquid rubber waterproofing](https://diywaterproofing.com.au/pages/about-liquid-rubber-waterproofing)
