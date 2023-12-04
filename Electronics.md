@@ -35,5 +35,34 @@ Now we gonna explain how the different systems operates, the different tests imp
 
 ### RC control system
 
+To control the movement of the robot we have decided to use radio frequency signals due to their great distance range and their widespread use in aeromodelling.
+
+This RC system is made up of two parts, the transmitter (control) and the receiver, which contains an antenna and is connected to the Arduino Mega that will be in charge of processing its signals.
+
+Our RC system has 8 data transmission channels of which we will use only 6. The reference of the information that is sent by each of the channels can be seen below:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/fd635a7e-374b-4c16-b738-462c073b9f6d" alt="RcController" width="700" />
+</p>
+
+And here we could see our receiver:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/5900eb53-f38f-4240-8f78-43cc67dae8e5" alt="RcReceiver" width="700" />
+</p>
+
+The channels that we will use in our case will be(The use of each one will depend on the control mode we are in):
+- Channel2: Measure the twist applied to the robot.
+- Channel3: Measure the power applied to the motors.
+- Channel4: Backup for twist if channel2 failed.
+- Channel5: Movement mode selector(three modes).
+- Channel6: On/Off software switch.
+
+Below you can see a diagram of the assembly of the receiving system on our Arduino:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/2017976d-7cf1-4ba9-a714-d85e37777afe" alt="RcControllerEschem" width="700" />
+</p>
+
 
 
