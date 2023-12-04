@@ -10,32 +10,30 @@
 ---
 
 ## Introduction
-The designed amphibious robot was initially intended to be able to swim and move by water using his horizontal propellers, hovering trough the water surface in a considerable high-speed thanks to his brush-less motors. But there is a couple of difficulties in modeling arises, mainly due to the unknown behavior of the water flow along the propellers of the robot, as they are partially submerged, depending on his angle arm-configuration and speed.
+The designed amphibious robot was initially intended to be able to swim and move by water using his horizontal propellers, hovering trough the water surface in a considerable high-speed thanks to his brush-less motors. But there is a couple of **difficulties in modeling arises**, mainly due to the **unknown behavior of the water flow along the propellers of the robot, as they are partially submerged, depending on his angle arm-configuration and speed**.
 
 ## Physics
-The physics involved in the motion of the robot are the responsible of the buoyancy of the robot, both in rest and in movement.
+The physics involved in the motion of the robot are the responsible of the buoyancy of the robot,** both in rest and in movement**.
 
 ### Buoyancy in movement
-The buoyancy of the robot in movement its achieved by the lift force, F(lift), created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area).
+The buoyancy of the robot in movement its achieved by the **lift force**,** F(lift)**, created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. **The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude**. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area).
 
 ### Buoyancy in rest
-The robot should be able to float in the water even in rest (propellers do not spin). In this case, we have the gravity force pushing down the robot to the center of the Earth. This force is given by F(gravity) = m*g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s².
+The robot should be able to float in the water even in **rest (propellers do not spin)**. In this case, we have the** gravity force** pushing down the robot to the center of the Earth. This force is given by F(gravity) = m*g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s². In the other hand, the **buoyancy force** is a force with **contrary** **direction** to the gravity force. It is given by the formula **F(buoyancy)= rho*V*g**, where rho is the water density (997kg/m³). Therefore, we need a balance between that 2 forces to maintain the robot in float: F(gravity) = F(buoyancy).
 
-The buoyancy force is a force with contrary direction to the gravity force. It is given by the formula F(buoyancy)= rho*V*g, where rho is the water density (997kg/m³). Therefore, we need a balance between that 2 forces to maintain the robot in float: F(gravity) = F(buoyancy).
+If we consider that our robot can have a range about 400-500 grams (depending on the additional sensors inside the shell, errors in calculations, etc...), and we substitute in the formula, we have: rho*V = m. **Knowing the robot mass (m) and water density(rho), we get that we need a Volume equal to the robot mass (between 0.4 and 0.5 liters).**
 
-If we consider that our robot can have a range about 400-500 grams (depending on the additional sensors inside the shell, errors in calculations, etc...), and we substitute in the formula, we have: rho*V = m. Knowing the robot mass (m) and water density(rho), we get that we need a Volume equal to the robot mass (between 0.4 and 0.5 liters).
-
-In other words, we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float. However, we must consider also that there's air inside the robot shell and also contributes to the buoyancy of the robot.
+In other words, **we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float**. However, we must consider also that there's air inside the robot shell and also contributes to the buoyancy of the robot.
 
 ## Floating Tanks
-The floating tanks compartment or chamber is the robot's part that maintains the body in float thanks to the air contained inside. The floating tanks should be allocated under the shell, as it is the mass center and the main part of the robot with electronics that should be on top of the water surface even if propellers are not spinning or there's a problem with them, and we can't move. As the robot configuration allow us to adjust a certain angle with the arms, we could assure the buoyancy of both left and right arms of the robot at certain angle range if the central part of the robot is in float.
+The floating tanks compartment or chamber is the robot's part that maintains the body in float thanks to the air contained inside. The floating tanks** should be allocated under the shell, as it is the mass center and the main part of the robot with electronics that should be on top of the water surface** even if propellers are not spinning or there's a problem with them, and we can't move. As the robot configuration allow us to adjust a certain angle with the arms, we could assure the buoyancy of both left and right arms of the robot at certain angle range if the central part of the robot is in float.
 
 In the previous section, we considered that we need between 0.4 and 0.5 liters of some material with a density << water density to maintain the robot in float. The most practical material to use is the air, which density is 1/800 of the air density, so we do not need to purchase any specific material.
 
-Another important characteristic that should have the floating tank is the form. As we are can command high velocities to the robot motors, we need to keep a aerodynamic shape and also a good stability with the water surface. In other words, the floating tanks should not be have a sphere form or irregular shapes.
+**Another important characteristic that should have the floating tank is the form.** As we are can command high velocities to the robot motors, we need to keep a** aerodynamic shape** and also a** good stability with the water surface**. In other words, the floating tanks should not be a sphere form recipient or have a irregular shapes.
 
 ## Floating Tanks fastening modeling
-The floating tanks are a set of 3 cylindrical recipients full of air of 22cm of large and 1.5cm of radius. Each of the tanks has a capacity of 155.5cm³ of air, (466.5cm³ in total). This tanks are attached to the robot by a set of 3 semi-circle rings that are screwed in the 4 side ramped pieces of the shell:
+The floating tanks are a set of **3 cylindrical recipients full of air of 22cm of large and 1.5cm of radius**. Each of the tanks has a capacity of **155.5cm³ of air**, (**466.5cm³ in total**). This tanks are** attached to the robot by a set of 3 semi-circle rings** that are screwed in the 4 side ramped pieces of the shell:
 
 <p align="center">
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/sujeccion-tanques.png" alt="Tanks fastening model" width="600" height="500">
@@ -53,17 +51,19 @@ The 4 screws are of type M3 and 10mm of large. With this fastening model for the
   <em>Shell with floating tanks</em>
 </p>
 
+Notice that the floating tanks can be chosen as any **generic recipient (cylindrical cosmetic recipients of plastic, some plastic bottles, etc...)** or designed with specific waterproof material and then filled with air and isolated to ensure the buoyancy of the system.
+
 ## Shell waterproof and cable isolation
-As many other materials, PLA absorbs humidity and water with time, loosing its impermeability. However, there is a variety of ways to deal with this issue:
+As many other materials,** PLA absorbs humidity and water with time, loosing its impermeability**. However, there is a variety of ways to deal with this issue:
 
-* Epoxy or Clear Resin: Applying a layer of epoxy or clear resin to the shell can seal it and make it waterproof. This method provides a durable and transparent coating.
+* **Epoxy or Clear Resin**: Applying a layer of epoxy or clear resin to the shell can seal it and make it waterproof. This method provides a durable and transparent coating.
 
-* Sealing Paints: Some sealing paints, such as acrylic sealing paints, can provide a protective layer that helps make the robot waterproof. 
+* **Sealing Paints**: Some sealing paints, such as acrylic sealing paints, can provide a protective layer that helps make the robot waterproof. 
 
-* Lacquers or Varnishes: Waterproof lacquers or varnishes can be applied to the robot to create a protective barrier. Make sure to use products that are safe for plastics and adhere well to PLA.
+* **Lacquers or Varnishes**: Waterproof lacquers or varnishes can be applied to the robot to create a protective barrier. Make sure to use products that are safe for plastics and adhere well to PLA.
 
-* Waterproof Sprays: There are waterproof sprays designed to protect porous materials like PLA.
+* **Waterproof Sprays**: There are waterproof sprays designed to protect porous materials like PLA.
 
-Even if applying any of this tips to ensure a waterproof material for the robot, we have to keep in mind that the shell has two holes for the cables that goes from the shell to the robot arms, so the robot is not 100% waterproof (splash during the movement of the robot in water can damage the electronic inside the shell). A solution for this problem is to apply water-proving liquid rubber around the shell holes to ensure is it totally covered.
+Even if applying any of this tips to ensure a waterproof material for the robot, we have to keep in mind that **the shell has two holes for the cables** that goes from the shell to the robot arms, so the robot is not 100% waterproof (splash during the movement of the robot in water can damage the electronic inside the shell). A solution for this problem is to **apply water-proving liquid rubber around the shell holes to ensure is it totally covered**.
 
 ## Links
