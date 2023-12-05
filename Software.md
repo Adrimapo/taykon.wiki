@@ -5,9 +5,9 @@ In this section we will see the software implementation of the controller of our
 ## Index
 * [Testing](#testing)
 * [Software design](#software-design)
-* [Class API](#class-api)
 * [RC data collection and processing](#rc-data-collection-and-processing)
 * [Motors control](motors-control)
+* [Class API](#class-api)
 ---
 ---
 
@@ -39,7 +39,11 @@ https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/97aa9d3b-e073-4
 
 Once all the previous tests were carried out, we decided to make a slightly more complex implementation using C++ object-oriented programming to simplify the Arduino code (.ino) as much as possible. We take advantage of the easy integration of c++ with the Arduino code, since to use the Arduino functions in this we will simply have to include the "Arduino.h" library.
 
-The idea to be able to encapsulate the electronics in the simplest way is to abstract the data collection from the RC receiver and process this data based on the established operating mode, to later use the processed data in our .ino program to indicate the output values(in this case the brushless motors). Below we can see the documentation of the class that will be in charge of this **"ControllerData"**:
+The idea to be able to encapsulate the electronics in the simplest way is to abstract the data collection from the RC receiver and process this data based on the established operating mode, to later use the processed data in our .ino program to indicate the output values(in this case the brushless motors). In the end of this page we can see the documentation of the class that will be in charge of this **"ControllerData"**:
+
+### RC data collection and processing
+
+
 
 # Class API
 
