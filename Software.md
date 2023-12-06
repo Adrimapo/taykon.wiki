@@ -5,8 +5,8 @@ In this section we will see the software implementation of the controller of our
 ## Index
 * [Testing](#testing)
 * [Software design](#software-design)
-* [RC data collection and processing](#rc-data-collection-and-processing)
-* [Motors control](motors-control)
+    * [RC data collection and processing](#rc-data-collection-and-processing)
+    * [Motors control](motors-control)
 * [Class API](#class-api)
 ---
 ---
@@ -41,15 +41,23 @@ Once all the previous tests were carried out, we decided to make a slightly more
 
 The idea to be able to encapsulate the electronics in the simplest way is to abstract the data collection from the RC receiver and process this data based on the established operating mode, to later use the processed data in our .ino program to indicate the output values(in this case the brushless motors). In the end of this page we can see the documentation of the class that will be in charge of this **"ControllerData"**:
 
-### RC data collection and processing
+#### RC data collection and processing
 
+As we have already mentioned, the idea of our code will be to be able to extract the values received by our RC receiver and process these to values understandable by the operator and the rest of the software components.
 
+To design all data extraction we will use the functions previously implemented for the tests. To know more details about this visit the [Class API](#class-api) section in the end of this page.
+
+#### Motors control
+
+To control the motors we will also follow the code used in the tests. In this case we use the Arduino Servo class to greatly simplify the implementation.
 
 # Class API
 
 ## Overview
 
-The `ControllerData` class is designed for processing input from a radio control (RC) transmitter, specifically for a robotic project. It reads raw values from different channels and provides processed data for controlling the movement of a robot.
+The `ControllerData` class is designed for processing input from a radio control (RC) transmitter. It reads raw values from different channels and provides processed data for controlling the movement of the robot.
+
+The power given to each motor will be calculated based on the power and twist values received from the RC controller and the current operating mode. This operating mode is chosen through one of the selectors on the control and the power calculation algorithm can be customized based on our needs by modifying it in the ControllerData class.
 
 ## Constructor
 
