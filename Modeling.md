@@ -125,6 +125,53 @@ Here is the **table of weights** of the shell and its components:
 | **Total**:            | **279g**             |
 
 ---
+---
+
+## Arm modeling
+
+### Motor Support
+For the motor support, the following profile was designed with two screw supports and a cavity for routing cables without excessive pressure. Initially, a support that was too large was created, leading to the interruption of the print. Subsequently, another model was made, but it lacked the screw portion, resulting in incomplete anchoring. Once the screw part was added, it yielded a satisfactory result.
+
+### Arm Cap
+To facilitate assembly, the arm cap was divided, using the same profile as the rest of the piece. Only one half was created, each with three notches serving as stops for the propeller shaft and intermediate shafts. The center hole is for the motor transmission. Initially, the hole was too tight, causing poor motor transmission due to slight rotation when screwing, resulting in constant friction against the arm. This problem was resolved by increasing the hole size.
+
+### Arm
+For the arm, mini-axes were initially designed for each gear, but it was observed that the screw caused the axis to come out. Therefore, only screw holes were left. In the first test, the position axis for the central gear was too low, causing it to come out. The size was increased to address this issue.
+
+The arm was attached to this part. In the first design, only a 1 cm radius circle was provided for cable passage, but in reality, it was found insufficient. A rectangle and an upper semicircular casing were created to pass the cables without excessive force.
+
+The initial arm design was as follows:
+
+<!-- arm_sketch -->
+
+From this connection, the body would be joined to the arm, both connected by a movable bar, printed together with the arm.
+
+The initial idea was a simple detainee, but it slipped, so a screw detainee was added to secure the bar.
+
+<!-- Insert image of both types of detainees from the wiki -->
+
+### Transmission System
+For the gear system, straight gears were used, as initially, there was no need to increase or decrease speed. Gears of the same size were used. Straight gears are ideal for this application as they can transmit high powers and have high mechanical efficiency, although they generate some noise.
+
+The gear system was created from an original gear with 23 teeth and a module of 1.2mm.
+
+<!-- Image of gears -->
+
+### Propeller
+Following the documentation of the original amphistar and after several tests, the following propeller profile was used:
+
+<!-- Propeller profile -->
+
+Later, the propeller was rotated at a 45° angle, and an array was used to triple the profile. Then, the three were connected to a cylinder with a radius of 6mm and a height of 51mm.
+
+The first test broke; it had a 30° angle, and although for other reasons, a 45° inclination was decided upon.
+
+<!-- Image of the broken propeller -->
+
+## Arm-Body Union Modeling
+
+---
+---
 ## Links
 [PDB FreeCAD model](https://www.thingiverse.com/thing:3068687)
 
