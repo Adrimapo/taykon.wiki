@@ -51,6 +51,8 @@ To design all data extraction we will use the functions previously implemented f
 
 To control the motors we will also follow the code used in the tests. In this case we use the Arduino Servo class to greatly simplify the implementation.
 
+The power given to each motor will be calculated based on the power and twist values received from the RC controller and the current operating mode. This operating mode is chosen through one of the selectors on the control and the power calculation algorithm can be customized based on our needs by modifying it in the ControllerData class.
+
 # Class API
 
 ## Overview
