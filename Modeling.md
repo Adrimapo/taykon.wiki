@@ -157,6 +157,9 @@ The gear system was created from an original gear with 23 teeth and a module of 
 
 <!-- Image of gears -->
 
+### Motor slave
+To transmit the motion of the motor, it was decided to use a link. The initial approach was with a screw, but during the test, the motor broke the link due to friction. Therefore, we decided to alter the design, securing the motor with 4 screws. Additionally, changes were made to the 3D printing parameters.
+
 ### Propeller
 Following the documentation of the original amphistar and after several tests, the following propeller profile was used:
 
