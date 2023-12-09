@@ -64,3 +64,10 @@ In this case, the piece was also rotated to have a larger wall surface.
 ### Standard Support
 #### Propeller
 For the propeller, standard support was more optimal to provide support to the thin profile. Additionally, supports touching only the bed were added to avoid support for the top screw hole since the printer demonstrated the capability to print it well without supports.
+
+---
+---
+
+## Motor slave
+This piece caused more issues as it is the one most exposed to frictional forces. A 10% infill proved to be insufficient. The solution involved researching various infill patterns in 3D printing, and it was discovered that the most effective pattern for strength is the hexagonal pattern. Consequently, this piece was printed with the hexagonal pattern and a 90% infill to enhance its resistance to friction.
+
