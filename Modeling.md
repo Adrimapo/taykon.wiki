@@ -91,10 +91,12 @@ Here is the final distribution of the shell:
 
 The blue body represents the Arduino MEGA, the green one the RC reciever. The red body represents the LIPO Battery, and the yellow one the Power Distribution Board.
 
+After some tests and problems we had with the electronics devices and the adjust space inside the shell, we increase the height of the shell tap from 5mm to 25mm.
+
 After this changes, we **reduced 1/3 of the total weight of the shell** (from 150g to 100g). Here is the final aspect of the shell closed:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/final-shell-closed.png" alt="Reduced arms shell model" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/final_preview.png" alt="Reduced arms shell model" width="800" height="600">
 </p>
 <p align="center">
   <em>Final Shell Model</em>
