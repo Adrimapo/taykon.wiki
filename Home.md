@@ -13,6 +13,9 @@
 * [Some Researches and Future View](#7-some-researches-and-future-view)
 
 ## 1. Introduction
+In the ever-evolving landscape of robotics, where ground and aerial counterparts have taken center stage, the **emergence of an amphibious robot represents a groundbreaking stride into uncharted territories**. The genesis of this innovative creation stems from a **critical realization** – a void in the realm of versatile robotic design. While numerous robots traverse the ground with agility and soar through the air with grace, the aquatic domain has remained largely untouched in the multi-functional robotic domain.
+
+Embarking on the realization of our vision, we are a dynamic group of 3 university students who proudly presents **TayKon** – a testament to our collective passion for pushing the boundaries of robotics. Fueled by our dedication to open-source ideals, TayKon stands as a fully free-software project, intertwining the realms of **robotics, mechanics, software programming, and physics.** Our collaborative journey encapsulates a **comprehensive exploration, encompassing rigorous research, unwavering commitment, and boundless imagination**. Through TayKon, we aim not only to introduce a groundbreaking amphibious robot but also to contribute to the ethos of shared knowledge and innovation, inspiring the next generation of robotic enthusiasts. 
 
 ## 2. Materials
 
