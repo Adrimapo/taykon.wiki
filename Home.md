@@ -30,7 +30,7 @@ In this section we will see how all the electronics of our robot have been imple
 
 ## 6. Software
 
-In this section we will see the software implementation of the controller of our robot that allows the abstraction of the different movement functions, synchronizing the different electronic elements that compose it. [See software section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Software)
+In this section we will see the software implementation of the controller of our robot that allows the abstraction of the different movement functions and synchronizing the different electronic elements that compose it. [See software section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Software)
 
 
 ## 7. Some Researches and Future View
