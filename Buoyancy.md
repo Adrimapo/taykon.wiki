@@ -80,6 +80,22 @@ We can plot the buoyancy force value depending on the submerged volume of the ro
   <em>Buoyancy force depending on the robot volume submerged</em>
 </p>
 
+The error seen in the graph reefers to the volume range value of arms/propellers that could be partially submerged in addition. The error was considered of +/- 5%.
+
+### Buoyancy force variation depending on environment
+Until now, we consider that water density is constant and of value 997kg/m³. However, the water density can change a little bit depending on the environment conditions and water properties, such as if we are over salt or fresh water, and also depending on the water temperature.
+
+As future functions of the robot could implicate moving above sea surface or rivers, and different temperature values, we can compute the small error margin depending on this characteristics and find a mid value or equilibrium point:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/equilibrium_point.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Equilibrium point of the Buoyancy Force depending on water properties </em>
+</p>
+
+We can see from the plot that the biggest existing difference possible is of 8,415-8,13=0,285 Newtons. This means that the error related with the water properties on the buoyancy value is insignificant, and the robot teorically would not have problems to move over different water surfaces in a range of temperature of [0,30]º Celsius.
+
 ## Floating Tanks
 The floating tanks compartment or chamber is the robot's part that maintains the body in float thanks to the air contained inside. The floating tanks **should be allocated under the shell, as it is the mass center and the main part of the robot with electronics that should be on top of the water surface** even if propellers are not spinning or there's a problem with them, and we can't move. As the robot configuration allow us to adjust a certain angle with the arms, we could assure the buoyancy of both left and right arms of the robot at certain angle range if the central part of the robot is in float.
 
