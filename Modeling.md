@@ -155,12 +155,25 @@ The initial idea was a simple detainee, but it slipped, so a screw detainee was 
 ### Transmission System
 For the gear system, straight gears were used, as initially, there was no need to increase or decrease speed. Gears of the same size were used. Straight gears are ideal for this application as they can transmit high powers and have high mechanical efficiency, although they generate some noise.
 
+Designing, the first issue we encountered was that the transmission system tended to jam. This was initially caused by the pressure exerted by the intermediate shafts, leading to the decision to allow some clearance with the screw instead of having a tight fit to enable the gear to move freely.
+
+The next issue was a bit more challenging to address. Once we had resolved the problem with the motor's set screw, we realized that it occasionally continued to jam. Since we didn't have the printer at that moment, the initial test was to check if the issue was caused by the central gear coming loose. To investigate, we fused (using glue and melted plastic) two gears from previous tests to see if this was the problem, but it turned out not to be the case.
+
+In the end, we discovered that the occasional power transmission failure was due to the slight accumulation of errors in printing and gear adjustment. Further research into these transmission systems revealed that if two gears have slightly different modules, they can still mesh. This allowed us to adjust the module to ensure that the central gear couldn't disengage from a propeller, even if only by a small margin.
+
+<!--Fotos de los engranajes quemados-->
+<!--Foto de la pequeña descompensaición de los engranajes ->
+
 The gear system was created from an original gear with 23 teeth and a module of 1.2mm.
 
 <!-- Image of gears -->
 
 ### Motor slave
 To transmit the motion of the motor, it was decided to use a link. The initial approach was with a screw, but during the test, the motor broke the link due to friction. Therefore, we decided to alter the design, securing the motor with 4 screws. Additionally, changes were made to the 3D printing parameters.
+
+The selection of screws was quite critical at this point; flat-tipped screws were required to prevent slippage and wear on the motor shaft.
+
+
 
 ### Propeller
 Following the documentation of the original amphistar and after several tests, the following propeller profile was used:
@@ -170,6 +183,8 @@ Following the documentation of the original amphistar and after several tests, t
 Later, the propeller was rotated at a 45° angle, and an array was used to triple the profile. Then, the three were connected to a cylinder with a radius of 6mm and a height of 51mm.
 
 The first test broke; it had a 30° angle, and although for other reasons, a 45° inclination was decided upon.
+
+Later on, this model also ended up breaking because the infill in the printing was not sufficient. However, once a more solid infill was used, the desired result was achieved.
 
 <!-- Image of the broken propeller -->
 
