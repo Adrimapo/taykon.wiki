@@ -18,7 +18,7 @@ The physics involved in the motion of the robot are the responsible of the buoya
 The brushless motors have an specific KV and voltage of power that transmits energy to the propellers in order to put them in movement. We can convert the RPM to meters per second to interpret in a better way the linear velocity of the robot depending on the RPM of the propellers, using the formula conversion:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/vel_formula.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/vel_formula.png" alt="1" width="600" height="100">
 </p>
 <p align="center">
   <em>Velocity conversion</em>
@@ -40,7 +40,7 @@ Typically, this force vary depending on all the robot specifications (propellers
 pressure difference according to Momentum Theory:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/lift_formula.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/lift_formula.png" alt="1" width="600" height="200">
 </p>
 <p align="center">
   <em>Lift force formula</em>
@@ -59,7 +59,7 @@ As the lift force depends on the robot velocity (commanded velocities to the pro
 The robot should be able to float in the water even in **rest (propellers do not spin)**. In this case, we have the **gravity force** pushing down the robot to the center of the Earth. This force is given by F(gravity) = m·g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s². In the other hand, the **buoyancy force** is a force with **contrary direction** to the gravity force. It is given by the formula **F(buoyancy)= rho·V·g**, where rho is the water density (997kg/m³). 
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/buoyancy_formula.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/buoyancy_formula.png" alt="1" width="600" height="100">
 </p>
 <p align="center">
   <em>Buoyancy force</em>
