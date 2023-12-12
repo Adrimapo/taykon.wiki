@@ -53,6 +53,12 @@ To control the motors we will also follow the code used in the tests. In this ca
 
 The power given to each motor will be calculated based on the power and twist values received from the RC controller and the current operating mode. This operating mode is chosen through one of the selectors on the control and the power calculation algorithm can be customized based on our needs by modifying it in the ControllerData class.
 
+Below you can see a schema of the class working:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/cd1b70c4-b2ea-428e-a7fa-e57aa0761b0b" alt="Schema" width="900" height="700" />
+</p>
+
 # Class API
 
 ## Overview
