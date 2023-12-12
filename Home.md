@@ -37,4 +37,17 @@ In this section we will see the software implementation of the controller of our
 ### Buoyancy and related physics involved
 The designed amphibious robot was initially intended to be able to swim and move by water using his horizontal propellers, hovering trough the water surface in a considerable high-speed thanks to his brush-less motors. But there is a couple of difficulties in modeling arises, mainly due to the unknown behavior of the physics related to the water flow along the propellers of the robot, as they are partially submerged, depending on his angle arm-configuration and speed. This is the topic of [this section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Buoyancy).
 
+## Future View
+
+Taykon is a high-speed amphibious robot that is functional in multiple environments, which is why it has high capabilities to be used in different fields adding some sensors such as cameras, lidar or specific designed modules:
+
+- Environment recognition
+- Rescue Operations
+- Scientific Research and Sampling
+- Education and Outreach
+- Waste cleaning
+- ...
+
+
+
 
