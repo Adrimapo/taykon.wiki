@@ -109,7 +109,7 @@ In [this directory](https://github.com/Adrimapo/Mecatronica-proyecto/tree/shell/
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/planos-carcasa.png" alt="Shell blueprint" width="800" height="600">
 </p>
 <p align="center">
-  <em>Final Shell Model</em>
+  <em>Shell blueprint</em>
 </p>
 
 ### Final resume of weights
