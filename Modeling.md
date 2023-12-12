@@ -106,7 +106,7 @@ After this changes, we **reduced 1/3 of the total weight of the shell** (from 15
 In [this directory](https://github.com/Adrimapo/Mecatronica-proyecto/tree/shell/planos) you can find the blueprints with the dimensions of the final shell model, as well as the Arduino Mega case and the Lipo Battery container. For the PDB case we used a free-model we found in thingiverse (see link in bibliograpy):
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/planos-carcasa.png" alt="Reduced arms shell model" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/planos-carcasa.png" alt="Shell blueprint" width="800" height="600">
 </p>
 <p align="center">
   <em>Final Shell Model</em>
