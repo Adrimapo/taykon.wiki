@@ -4,31 +4,25 @@
 </p>
 
 ## Índice
-1. [Introduction](#introduction)
-2. [Materials](#materials)
-3. [Modeling](#modeling)
-4. [3D Printing](#3d-printing)
-5. [Electronics](#electronics)
-6. [Software](#software)
-7. [Some Researches and Future View](#some-researches-and-future-view)
+* [Introduction](#1-introduction-introduction)
+* [Materials](#2-materials)
+* [Modeling](#3-modeling)
+* [3D Printing](#4-3d-printing)
+* [Electronics](#5-electronics)
+* [Software](#6-software)
+* [Some Researches and Future View](#7-some-researches-and-future-view)
 
-## 1. Introduction {#introduction}
+## 1. Introduction
 
+## 2. Materials
 
-## 2. Materials {#materials}
+## 3. Modeling
 
+## 4. 3D Printing
 
-## 3. Modeling {#modeling}
+## 5. Electronics
 
+## 6. Software
 
-## 4. 3D Printing {#3d-printing}
-
-
-## 5. Electronics {#electronics}
-
-
-## 6. Software {#software}
-
-
-## 7. Some Researches and Future View {#some-researches-and-future-view}
+## 7. Some Researches and Future View
 
