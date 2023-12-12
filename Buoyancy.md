@@ -14,15 +14,71 @@ The designed amphibious robot was initially intended to be able to swim and move
 ## Physics
 The physics involved in the motion of the robot are the responsible of the buoyancy of the robot, **both in rest and in movement**.
 
+## Velocity
+The brushless motors have an specific KV and voltage of power that transmits energy to the propellers in order to put them in movement. We can convert the RPM to meters per second to interpret in a better way the linear velocity of the robot depending on the RPM of the propellers, using the formula conversion:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/vel_formula.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Velocity conversion</em>
+</p>
+
+Notice that the commanded velocities to the propellers in managed by the motor, using a comfortable range of velocities from a really slow spinning velocity to a really high RPM value:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/velocity_conversion.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Velocity conversion</em>
+</p>
+
 ### Buoyancy in movement
-The buoyancy of the robot in movement its achieved by the **lift force** , **F(lift)** , created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. **The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude**. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area).
+The buoyancy of the robot in movement its achieved by the **lift force** , **F(lift)** , created with the propellers. The lift force is proportional to the density of the fluid and to the square of the rotational speed. **The propellers rotating at high speed produce lift forces that elevate the robot relative to the water level, reducing the buoyancy force’s magnitude**. The value of this lift force depends on the radius of the propeller, the spin velocity, and the angle of the propeller with the water surface (effective covering area). 
+
+Typically, this force vary depending on all the robot specifications (propellers characteristics, lift coefficients, etc), that complicates the compute and effect of this force in the environment of the robot. Lift force can be calculated from the
+pressure difference according to Momentum Theory:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/lift_formula.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Lift force formula</em>
+</p>
+
+As the lift force depends on the robot velocity (commanded velocities to the propellers), we can plot this relation in the following figure:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/lift_force.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Lift force related with the robot velocity</em>
+</p>
 
 ### Buoyancy in rest
-The robot should be able to float in the water even in **rest (propellers do not spin)**. In this case, we have the **gravity force** pushing down the robot to the center of the Earth. This force is given by F(gravity) = m·g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s². In the other hand, the **buoyancy force** is a force with **contrary direction** to the gravity force. It is given by the formula **F(buoyancy)= rho·V·g**, where rho is the water density (997kg/m³). Therefore, we need a balance between that 2 forces to maintain the robot in float: F(gravity) = F(buoyancy).
+The robot should be able to float in the water even in **rest (propellers do not spin)**. In this case, we have the **gravity force** pushing down the robot to the center of the Earth. This force is given by F(gravity) = m·g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s². In the other hand, the **buoyancy force** is a force with **contrary direction** to the gravity force. It is given by the formula **F(buoyancy)= rho·V·g**, where rho is the water density (997kg/m³). 
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/buoyancy_formula.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Buoyancy force</em>
+</p>
+
+Therefore, we need a balance between that 2 forces to maintain the robot in float: F(gravity) = F(buoyancy):
 
 If we consider that our robot can have a range about 400-500 grams (depending on the additional sensors inside the shell, errors in calculations, etc...), and we substitute in the formula, we have: rho*V = m. **Knowing the robot mass (m) and water density(rho), we get that we need a Volume equal to the robot mass (between 0.4 and 0.5 liters).**
 
 In other words, **we need to add the same amount of mass of air (or any other material which density is < water density) to maintain the robot in float**. However, we must consider also that there's air inside the robot shell and also contributes to the buoyancy of the robot.
+
+We can plot the buoyancy force value depending on the submerged volume of the robot:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/buoyancy.png" alt="1" width="600" height="500">
+</p>
+<p align="center">
+  <em>Buoyancy force depending on the robot volume submerged</em>
+</p>
 
 ## Floating Tanks
 The floating tanks compartment or chamber is the robot's part that maintains the body in float thanks to the air contained inside. The floating tanks **should be allocated under the shell, as it is the mass center and the main part of the robot with electronics that should be on top of the water surface** even if propellers are not spinning or there's a problem with them, and we can't move. As the robot configuration allow us to adjust a certain angle with the arms, we could assure the buoyancy of both left and right arms of the robot at certain angle range if the central part of the robot is in float.
