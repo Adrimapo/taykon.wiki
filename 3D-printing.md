@@ -21,14 +21,34 @@ The software used to generate .gcode files from the .stl designs in FreeCAD was 
 ---
 
 ## Supports
-Support generation varied depending on the part. For example, traditional supports were more effective for propellers, while tree supports were used for arms, as they are often more optimal and allow for more material savings. For arms, it looked like this:
+Support generation varied depending on the part. For example, traditional supports were more effective for propellers, while tree supports were used for arms, as they are often more optimal and allow for more material savings. 
 
-<!-- standard_support -->
-<!-- tree_support -->
 
-Initially, manual support placement was attempted, but it proved to be a tedious task. Automatically generated supports in Cura tend to save more material, especially tree-shaped ones.
+The first trial of supports was inserted manually, this was the worst way to add supports:
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/1ce70c6c-ec6b-4abc-99a7-53517f5a1a86" alt="helice_soportes_standard" height="450">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/eda30815-316c-4ce1-8561-aff275dab7be" alt="soporte1" height="450">
+</p>
 
-<!-- propeller_standard_support -->
+
+Initially, manual support placement was attempted, but it proved to be a tedious task. Automatically generated supports in Cura tend to save more material.
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/8f2c20c2-0b2b-4bc7-b00f-ed752437a457" alt="soporte_standard" height="350"</p>
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/e71f547e-9e8e-4261-bfe4-673021f3b422" alt="soporte3" height="350">
+
+
+
+But for some figures, tree supports were much more optimal, for example, for this last one:
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/f8d3306b-3dc2-4787-9cd4-fa94950cb8e5" alt="soporte_arbol" height="350">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/91ca1ca1-3f0a-4c0b-964d-838f6c58e49e" alt="soporte2" height="350">
+
+</p>
+
+
+
 
 ---
 ---
