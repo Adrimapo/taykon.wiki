@@ -11,7 +11,7 @@
      - [Standard Support](#standard-support)
        - [Propeller](#propeller)
    - [Motor Slave](#motor-slave)
-
+* [Printing summary](#printing-summary)
 ---
 ---
 
@@ -110,4 +110,27 @@ This piece caused more issues as it is the one most exposed to frictional forces
 <p align="center">
 <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/80767baa-3db1-459b-9149-da28e06e31d0" alt="motor_slave" width="40%"></p>
 </div>
+
+---
+---
+
+
+## Printing Summary:
+Assuming that the printer has a power rating of 200 watts with a cost of 0.07119 €/kWh. The required material is also listed in the table, and consider that one kilogram of PLA costs 17 euros. Using the provided table, complete the pricing column.
+
+| Piece                   | Number of Pieces | Weight | Printing Time | Estimated Price |
+|-------------------------|-------------------|--------|----------------|------------------|
+| Main Shell              | 1                 | 105g   | 5h 42 min       | 2.5978 €         |
+| Lid                     | 1                 | 46g    | 1h 50 min       | 1.0441 €         |
+| Arm                     | 2                 | 65g    | 2h 38min        | 2.6722 €         |
+| Arm Lid                 | 2                 | 26g    | 42 min          | 0.5423 €         |
+| Motor Shell             | 2                 | 17g    | 44min           | 0.3938 €         |
+| Propeller               | 4                 | 13g    | 36 min          | 0.3074 €         |
+| Propeller Gears         | 4                 | 3g     | 7min            | 0.0683 €         |
+| Motor Fasteners         | 2                 | 3g     | 7min            | 0.0683 €         |
+| Motor Gears             | 2                 | 5g     | 16min           | 0.1235 €         |
+| Intermediate Gears      | 4                 | 4g     | 12 min          | 0.0966 €         |
+| Axles                   | 4                 | 2g     | 8 min           | 0.0526 €         |
+| **Totals**              | **26**            | **391g** | **15h 24min**   | **7.9659 €**     |
+
 
