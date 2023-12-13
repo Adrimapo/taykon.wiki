@@ -141,8 +141,19 @@ Here is the **table of weights** of the shell and its components:
 ### Motor Support
 For the motor support, the following profile was designed with two screw supports and a cavity for routing cables without excessive pressure. Initially, a support that was too large was created, leading to the interruption of the print. Subsequently, another model was made, but it lacked the screw portion, resulting in incomplete anchoring. Once the screw part was added, it yielded a satisfactory result.
 
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/db3ee43c-ef30-492b-a368-c635ee947316" alt="tapa_motor_cad" height="350">
+</p>
+
+
 ### Arm Cap
 To facilitate assembly, the arm cap was divided, using the same profile as the rest of the piece. Only one half was created, each with three notches serving as stops for the propeller shaft and intermediate shafts. The center hole is for the motor transmission. Initially, the hole was too tight, causing poor motor transmission due to slight rotation when screwing, resulting in constant friction against the arm. This problem was resolved by increasing the hole size.
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/7924991f-0567-4a9b-b541-c1139325ad5c" alt="Screenshot from 2023-12-06 16-33-56" height="350">
+</p>
+
+
+
 
 ### Arm
 For the arm, mini-axes were initially designed for each gear, but it was observed that the screw caused the axis to come out. Therefore, only screw holes were left. In the first test, the position axis for the central gear was too low, causing it to come out. The size was increased to address this issue.
@@ -151,7 +162,9 @@ The arm was attached to this part. In the first design, only a 1 cm radius circl
 
 The initial arm design was as follows:
 
-<!-- arm_sketch -->
+
+
+
 
 From this connection, the body would be joined to the arm, both connected by a movable bar, printed together with the arm.
 
@@ -162,30 +175,39 @@ The initial idea was a simple detainee, but it slipped, so a screw detainee was 
 ### Transmission System
 For the gear system, straight gears were used, as initially, there was no need to increase or decrease speed. Gears of the same size were used. Straight gears are ideal for this application as they can transmit high powers and have high mechanical efficiency, although they generate some noise.
 
+The gear system was created from an original gear with 23 teeth and a module of 1.2mm.
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/a2134261-388c-44e0-b993-7c3c166bbfc6" alt="Screenshot from 2023-12-06 23-02-02" height="350">
+</p>
+
 Designing, the first issue we encountered was that the transmission system tended to jam. This was initially caused by the pressure exerted by the intermediate shafts, leading to the decision to allow some clearance with the screw instead of having a tight fit to enable the gear to move freely.
 
 The next issue was a bit more challenging to address. Once we had resolved the problem with the motor's set screw, we realized that it occasionally continued to jam. Since we didn't have the printer at that moment, the initial test was to check if the issue was caused by the central gear coming loose. To investigate, we fused (using glue and melted plastic) two gears from previous tests to see if this was the problem, but it turned out not to be the case.
 
 In the end, we discovered that the occasional power transmission failure was due to the slight accumulation of errors in printing and gear adjustment. Further research into these transmission systems revealed that if two gears have slightly different modules, they can still mesh. This allowed us to adjust the module to ensure that the central gear couldn't disengage from a propeller, even if only by a small margin.
 
+However, these were not the only issues; we also observed how challenging it is when it comes to adjusting screws, finding the right ones, and adjusting them in such a way that everything stays straight and follows the model. The last problem we encountered was a precision failure in printing. The measurements of the arm housing were aligned with the axes, but upon closing it, this caused pressure on the gears and prevented them from turning, forcing the motor. To address this, since we didn't have a 3D printer available, we had to cut the axes.
+
 <!--Fotos de los engranajes quemados-->
-<!--Foto de la pequeña descompensaición de los engranajes ->
+<!--Foto de la pequeña descompensaición de los engranajes -->
 
-The gear system was created from an original gear with 23 teeth and a module of 1.2mm.
-
-<!-- Image of gears -->
+---
 
 ### Motor slave
 To transmit the motion of the motor, it was decided to use a link. The initial approach was with a screw, but during the test, the motor broke the link due to friction. Therefore, we decided to alter the design, securing the motor with 4 screws. Additionally, changes were made to the 3D printing parameters.
 
 The selection of screws was quite critical at this point; flat-tipped screws were required to prevent slippage and wear on the motor shaft.
 
-
+---
 
 ### Propeller
 Following the documentation of the original amphistar and after several tests, the following propeller profile was used:
 
-<!-- Propeller profile -->
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/edf21e78-3419-46c6-a415-63b6d67615f5" alt="perfil_helice" width="40%">
+</p>
+
+
 
 Later, the propeller was rotated at a 45° angle, and an array was used to triple the profile. Then, the three were connected to a cylinder with a radius of 6mm and a height of 51mm.
 
@@ -195,10 +217,17 @@ Later on, this model also ended up breaking because the infill in the printing w
 
 <!-- Image of the broken propeller -->
 
+---
+---
+
 ## Arm-Body Union Modeling
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/1572eb3e-a427-4225-9c9b-d0f8015a35db" alt="Boceto_brazo" height="350">
+</p>
 
 ---
 ---
+
 ## Links
 [PDB FreeCAD model](https://www.thingiverse.com/thing:3068687)
 
