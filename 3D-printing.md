@@ -7,9 +7,10 @@
 * [Gcode for Parts](#gcode-for-parts)
    - [Parts with Standard Configuration](#parts-with-standard-configuration)
      - [Arm Cap](#arm-cap)
-   - [Tree Support](#tree-support)
-   - [Standard Support](#standard-support)
-     - [Propeller](#propeller)
+     - [Tree Support](#tree-support)
+     - [Standard Support](#standard-support)
+       - [Propeller](#propeller)
+   - [Motor Slave](#motor-slave)
 
 ---
 ---
