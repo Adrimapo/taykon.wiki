@@ -18,11 +18,13 @@ In the ever-evolving landscape of robotics, where ground and aerial counterparts
 Embarking on the realization of our vision, we are a dynamic group of 3 university students who proudly presents **TayKon** – a testament to our collective passion for pushing the boundaries of robotics. Fueled by our dedication to open-source ideals, TayKon stands as a fully free-software project, intertwining the realms of **robotics, mechanics, software programming, and physics.** Our collaborative journey encapsulates a **comprehensive exploration, encompassing rigorous research, unwavering commitment, and boundless imagination**. Through TayKon, we aim not only to introduce a groundbreaking amphibious robot but also to contribute to the ethos of shared knowledge and innovation, inspiring the next generation of robotic enthusiasts. 
 
 ## 2. Materials
+To reduce costs and simplify the printing process, we chose to manufacture the entire structure using PLA. However, we found it fascinating to explore more optimal materials for the robot, considering aspects such as strength, durability, and other specific properties. [See materials section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Materials)
 
 ## 3. Modeling
 The [following section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Modeling) of the wiki focus mainly in the structure and technical specifications of the robot modeling. All the modeling, except for the screws, had been modeled using the software FreeCAD. This section is also closely related with the section of materials, as it explains the technical aspects of the materials and configuration used for the construction of the robot, as is it mainly composed of 3D printer material.
 
 ## 4. 3D Printing
+Within this section, we delved into a variety of parameters and techniques associated with 3D printing. For instance, we investigated the utilization of different support structures and examined the impact of varying infill patterns on the strength of the printed piece. This exploration aimed to optimize the printing process by identifying key factors that contribute to enhanced structural integrity and overall performance in 3D-printed objects. [See 3D printing section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/3D-printing)
 
 ## 5. Electronics
 
