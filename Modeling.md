@@ -148,7 +148,10 @@ Subsequently, another model was made, but it lacked the screw portion, resulting
 
 <p align="center">
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/db3ee43c-ef30-492b-a368-c635ee947316" alt="tapa_motor_cad" height="350">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/bfed377a-f96b-4511-a63b-85bc1077f443" alt="Screenshot from 2023-12-13 12-05-47" height="350">
+
 </p>
+
 
 
 ### Arm Cap
@@ -167,8 +170,14 @@ For the arm, mini-axes were initially designed for each gear, but it was observe
 The arm was attached to this part. In the first design, only a 1 cm radius circle was provided for cable passage, but in reality, it was found insufficient. A rectangle and an upper semicircular casing were created to pass the cables without excessive force.
 <p align="center">
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/237b9753-0888-429d-af2f-31e3c5650809" alt="Screenshot from 2023-12-13 04-57-29" height="350">
+
+
 </p>
 
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/8e820293-c279-46d2-9802-42e6ae4bddad" alt="Screenshot from 2023-12-13 12-09-54" height="350">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/73ce4b28-c4f4-4c96-89ce-8a85502f291d" alt="Screenshot from 2023-12-13 12-05-26" height="350">
+</p>
 
 
 
@@ -182,6 +191,15 @@ The gear system was created from an original gear with 23 teeth and a module of 
 <p align="center">
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/a2134261-388c-44e0-b993-7c3c166bbfc6" alt="Screenshot from 2023-12-06 23-02-02" height="350">
 </p>
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/eec83d21-47dc-4d51-93de-b93b27bc7b06" alt="Screenshot from 2023-12-13 11-59-18" height="250">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/fb260518-ff2d-4ebc-a3da-6fff62c0c995" alt="Screenshot from 2023-12-13 11-59-30" height="250">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/29a32922-b10f-47fa-be3a-656e64d6f76e" alt="Screenshot from 2023-12-13 11-59-39" height="250">
+</p>
+
+
+
 
 Designing, the first issue we encountered was that the transmission system tended to jam. This was initially caused by the pressure exerted by the intermediate shafts, leading to the decision to allow some clearance with the screw instead of having a tight fit to enable the gear to move freely.
 
@@ -198,7 +216,10 @@ However, these were not the only issues; we also observed how challenging it is 
 
 ### Motor slave
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/ed5ffbcd-c2b2-49b5-b8de-e2e4ea83935f" alt="Screenshot from 2023-12-09 13-07-19" height="350">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/ed5ffbcd-c2b2-49b5-b8de-e2e4ea83935f" alt="Screenshot from 2023-12-09 13-07-19" height="250">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/38087b46-2e34-4208-b4ee-878015719319" alt="Screenshot from 2023-12-13 12-00-05" height="250">
+
+
 </p>
 
 To transmit the motion of the motor, it was decided to use a link. The initial approach was with a screw, but during the test, the motor broke the link due to friction. Therefore, we decided to alter the design, securing the motor with 4 screws. Additionally, changes were made to the 3D printing parameters.
@@ -226,7 +247,9 @@ Following the documentation of the original amphistar and after several tests, t
 
 </p>
 
-
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/852da884-d69c-4358-b176-696a011de775" alt="Screenshot from 2023-12-13 11-59-51" height="350">
+</p>
 
 
 Later, the propeller was rotated at a 45° angle, and an array was used to triple the profile. Then, the three were connected to a cylinder with a radius of 6mm and a height of 51mm.
