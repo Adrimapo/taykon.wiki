@@ -54,9 +54,7 @@ Taykon is a high-speed amphibious robot that is functional in multiple environme
 - Waste cleaning
 - ...
 
-Below you can see the first test of movement at low speeds:
-
-
+In the [following video](https://youtu.be/3HpgbtUJ-3U) you can see the **first test of movement at low speeds**:
 
 ## Closing
 
