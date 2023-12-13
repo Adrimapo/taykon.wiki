@@ -139,7 +139,13 @@ Here is the **table of weights** of the shell and its components:
 ## Arm modeling
 
 ### Motor Support
-For the motor support, the following profile was designed with two screw supports and a cavity for routing cables without excessive pressure. Initially, a support that was too large was created, leading to the interruption of the print. Subsequently, another model was made, but it lacked the screw portion, resulting in incomplete anchoring. Once the screw part was added, it yielded a satisfactory result.
+For the motor support, the following profile was designed with two screw supports and a cavity for routing cables without excessive pressure. Initially, a support that was too large was created, leading to the interruption of the print. 
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/12532c64-2295-4acc-b209-0a0b97ded27e" alt="brokeCover" height="350">
+</p>
+
+Subsequently, another model was made, but it lacked the screw portion, resulting in incomplete anchoring. Once the screw part was added, it yielded a satisfactory result.
 
 <p align="center">
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/db3ee43c-ef30-492b-a368-c635ee947316" alt="tapa_motor_cad" height="350">
@@ -147,6 +153,7 @@ For the motor support, the following profile was designed with two screw support
 
 
 ### Arm Cap
+
 To facilitate assembly, the arm cap was divided, using the same profile as the rest of the piece. Only one half was created, each with three notches serving as stops for the propeller shaft and intermediate shafts. The center hole is for the motor transmission. Initially, the hole was too tight, causing poor motor transmission due to slight rotation when screwing, resulting in constant friction against the arm. This problem was resolved by increasing the hole size.
 <p align="center">
   <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/7924991f-0567-4a9b-b541-c1139325ad5c" alt="Screenshot from 2023-12-06 16-33-56" height="350">
@@ -159,21 +166,18 @@ To facilitate assembly, the arm cap was divided, using the same profile as the r
 For the arm, mini-axes were initially designed for each gear, but it was observed that the screw caused the axis to come out. Therefore, only screw holes were left. In the first test, the position axis for the central gear was too low, causing it to come out. The size was increased to address this issue.
 
 The arm was attached to this part. In the first design, only a 1 cm radius circle was provided for cable passage, but in reality, it was found insufficient. A rectangle and an upper semicircular casing were created to pass the cables without excessive force.
-
-The initial arm design was as follows:
-
-
-
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/237b9753-0888-429d-af2f-31e3c5650809" alt="Screenshot from 2023-12-13 04-57-29" height="350">
+</p>
 
 
-From this connection, the body would be joined to the arm, both connected by a movable bar, printed together with the arm.
 
-The initial idea was a simple detainee, but it slipped, so a screw detainee was added to secure the bar.
 
-<!-- Insert image of both types of detainees from the wiki -->
 
 ### Transmission System
-For the gear system, straight gears were used, as initially, there was no need to increase or decrease speed. Gears of the same size were used. Straight gears are ideal for this application as they can transmit high powers and have high mechanical efficiency, although they generate some noise.
+
+For the gear system, straight gears were used, as initially, there was no need to increase or decrease speed. Gears of the same size were used. Straight gears are ideal for this application as they can transmit high powers and have high mechanical efficiency, although they generate some noise. 
+
 
 The gear system was created from an original gear with 23 teeth and a module of 1.2mm.
 <p align="center">
@@ -212,10 +216,14 @@ Following the documentation of the original amphistar and after several tests, t
 Later, the propeller was rotated at a 45° angle, and an array was used to triple the profile. Then, the three were connected to a cylinder with a radius of 6mm and a height of 51mm.
 
 The first test broke; it had a 30° angle, and although for other reasons, a 45° inclination was decided upon.
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/6fd2bc4c-4232-44ff-ac28-26b380135992" alt="heliceRota" height="350">
+</p>
 
 Later on, this model also ended up breaking because the infill in the printing was not sufficient. However, once a more solid infill was used, the desired result was achieved.
 
-<!-- Image of the broken propeller -->
+
+
 
 ---
 ---
