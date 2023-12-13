@@ -3,7 +3,7 @@
 <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/86cb317b-1b63-4c4c-a01d-b14d574cbeb6" alt="TayKon_logo" width="800" height="500"/>
 </p>
 
-## Índice
+## Index
 * [Introduction](#1-introduction-introduction)
 * [Materials](#2-materials)
 * [Modeling](#3-modeling)
@@ -11,6 +11,7 @@
 * [Electronics](#5-electronics)
 * [Software](#6-software)
 * [Some Researches and Future View](#7-some-researches-and-future-view)
+* [Mount](#8-Mount)
 
 ## 1. Introduction
 In the ever-evolving landscape of robotics, where ground and aerial counterparts have taken center stage, the **emergence of an amphibious robot represents a groundbreaking stride into uncharted territories**. The genesis of this innovative creation stems from a **critical realization** – a void in the realm of versatile robotic design. While numerous robots traverse the ground with agility and soar through the air with grace, the aquatic domain has remained largely untouched in the multi-functional robotic domain.
@@ -39,7 +40,8 @@ In this section we will see the software implementation of the controller of our
 ### Buoyancy and related physics involved
 The designed amphibious robot was initially intended to be able to swim and move by water using his horizontal propellers, hovering trough the water surface in a considerable high-speed thanks to his brush-less motors. But there is a couple of difficulties in modeling arises, mainly due to the unknown behavior of the physics related to the water flow along the propellers of the robot, as they are partially submerged, depending on his angle arm-configuration and speed. This is the topic of [this section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Buoyancy).
 
-## Future View
+
+### Future View
 
 Taykon is a high-speed amphibious robot that is functional in multiple environments, which is why it has high capabilities to be used in different fields adding some sensors such as cameras, lidar or specific designed modules:
 
@@ -50,6 +52,7 @@ Taykon is a high-speed amphibious robot that is functional in multiple environme
 - Waste cleaning
 - ...
 
-
+## 8. Mount
+[Basic guide to mount the robot](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Mount)
 
 
