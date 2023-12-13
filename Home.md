@@ -56,3 +56,11 @@ Taykon is a high-speed amphibious robot that is functional in multiple environme
 [Basic guide to mount the robot](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Mount)
 
 
+## Closing
+
+Thanks for reading this wiki. We have dedicated many hours and love to this project and we hope you liked it. 
+
+<p align="center">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991722/dfd0be39-5902-4590-b67d-4aecee97356f" alt="Drift" width="800" height="500"/>
+</p>
+
