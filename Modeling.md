@@ -4,7 +4,6 @@
 * [Introduction](#introduction)
 * [Shell Modeling](#shell-modeling)
 * [Arm Modeling](#arm-modeling)
-* [Arm-Body Union Modeling](#union-modeling)
 * [Links](#links)
 ---
 
@@ -198,6 +197,10 @@ However, these were not the only issues; we also observed how challenging it is 
 ---
 
 ### Motor slave
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/ed5ffbcd-c2b2-49b5-b8de-e2e4ea83935f" alt="Screenshot from 2023-12-09 13-07-19" height="350">
+</p>
+
 To transmit the motion of the motor, it was decided to use a link. The initial approach was with a screw, but during the test, the motor broke the link due to friction. Therefore, we decided to alter the design, securing the motor with 4 screws. Additionally, changes were made to the 3D printing parameters.
 
 This was the result of the first test, but thanks to the four screws, the motor was better secured, preventing this from happening:
@@ -218,8 +221,11 @@ The selection of screws was quite critical at this point; flat-tipped screws wer
 Following the documentation of the original amphistar and after several tests, the following propeller profile was used:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/edf21e78-3419-46c6-a415-63b6d67615f5" alt="perfil_helice" width="40%">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/edf21e78-3419-46c6-a415-63b6d67615f5" alt="perfil_helice" height="250">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/0e0eb0db-a53b-4010-83ba-a8e225c00c67" alt="Screenshot from 2023-12-13 05-11-16" height="250">
+
 </p>
+
 
 
 
@@ -238,13 +244,6 @@ Later on, this model also ended up breaking because the infill in the printing w
 ---
 ---
 
-## Arm-Body Union Modeling
-<p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/1572eb3e-a427-4225-9c9b-d0f8015a35db" alt="Boceto_brazo" height="350">
-</p>
-
----
----
 
 ## Links
 [PDB FreeCAD model](https://www.thingiverse.com/thing:3068687)
