@@ -1,4 +1,3 @@
-# Mount
 
 ## Table of Contents
 
