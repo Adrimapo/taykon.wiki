@@ -62,8 +62,10 @@ Another discovery was the importance of fans. In the initial layers, having the 
 This is the difference between before and after this advises: 
 
 <p align="center">
- <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/cd28db87-f527-4ff9-8d0f-0e29a0a207d8" alt="diferencias" width="40%">
+ <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/cd28db87-f527-4ff9-8d0f-0e29a0a207d8" alt="diferencias" height="350">
+<img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/f01ee540-0d8a-4a54-8938-df223492127b" alt="printingFailure" height="350">
 </p>
+
 
 
 ---
