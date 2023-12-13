@@ -120,17 +120,17 @@ Assuming that the printer has a power rating of 200 watts with a cost of 0.07119
 
 | Piece                   | Number of Pieces | Weight | Printing Time | Estimated Price |
 |-------------------------|-------------------|--------|----------------|------------------|
-| Main Shell              | 1                 | 105g   | 5h 42 min       | 2.5978 €         |
-| Lid                     | 1                 | 46g    | 1h 50 min       | 1.0441 €         |
-| Arm                     | 2                 | 65g    | 2h 38min        | 2.6722 €         |
-| Arm Lid                 | 2                 | 26g    | 42 min          | 0.5423 €         |
-| Motor Shell             | 2                 | 17g    | 44min           | 0.3938 €         |
-| Propeller               | 4                 | 13g    | 36 min          | 0.3074 €         |
-| Propeller Gears         | 4                 | 3g     | 7min            | 0.0683 €         |
-| Motor Fasteners         | 2                 | 3g     | 7min            | 0.0683 €         |
-| Motor Gears             | 2                 | 5g     | 16min           | 0.1235 €         |
-| Intermediate Gears      | 4                 | 4g     | 12 min          | 0.0966 €         |
-| Axles                   | 4                 | 2g     | 8 min           | 0.0526 €         |
-| **Totals**              | **26**            | **391g** | **15h 24min**   | **7.9659 €**     |
+| Main Shell              | 1                 | 105g   | 5h 42 min       | 2.59 €         |
+| Lid                     | 1                 | 46g    | 1h 50 min       | 1.04 €         |
+| Arm                     | 2                 | 65g    | 2h 38min        | 2.67 €         |
+| Arm Lid                 | 2                 | 26g    | 42 min          | 0.54 €         |
+| Motor Shell             | 2                 | 17g    | 44min           | 0.39 €         |
+| Propeller               | 4                 | 13g    | 36 min          | 0.30 €         |
+| Propeller Gears         | 4                 | 3g     | 7min            | 0.06 €         |
+| Motor Fasteners         | 2                 | 3g     | 7min            | 0.06 €         |
+| Motor Gears             | 2                 | 5g     | 16min           | 0.12 €         |
+| Intermediate Gears      | 4                 | 4g     | 12 min          | 0.09 €         |
+| Axles                   | 4                 | 2g     | 8 min           | 0.05 €         |
+| **Totals**              | **26**            | **391g** | **15h 24min**   | **7.96 €**     |
 
 
