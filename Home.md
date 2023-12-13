@@ -10,8 +10,8 @@
 * [3D Printing](#4-3d-printing)
 * [Electronics](#5-electronics)
 * [Software](#6-software)
-* [Some Researches and Future View](#7-some-researches-and-future-view)
-* [Mount](#8-Mount)
+* [Mount](#7-Mount)
+* [Some Researches and Future View](#8-some-researches-and-future-view)
 
 ## 1. Introduction
 In the ever-evolving landscape of robotics, where ground and aerial counterparts have taken center stage, the **emergence of an amphibious robot represents a groundbreaking stride into uncharted territories**. The genesis of this innovative creation stems from a **critical realization** – a void in the realm of versatile robotic design. While numerous robots traverse the ground with agility and soar through the air with grace, the aquatic domain has remained largely untouched in the multi-functional robotic domain.
@@ -35,8 +35,10 @@ In this section we will see how all the electronics of our robot have been imple
 
 In this section we will see the software implementation of the controller of our robot that allows the abstraction of the different movement functions and synchronizing the different electronic elements that compose it. [See software section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Software)
 
+## 7. Mount
+[Basic guide to mount the robot](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Mount)
 
-## 7. Some Researches and Future View
+## 8. Some Researches and Future View
 ### Buoyancy and related physics involved
 The designed amphibious robot was initially intended to be able to swim and move by water using his horizontal propellers, hovering trough the water surface in a considerable high-speed thanks to his brush-less motors. But there is a couple of difficulties in modeling arises, mainly due to the unknown behavior of the physics related to the water flow along the propellers of the robot, as they are partially submerged, depending on his angle arm-configuration and speed. This is the topic of [this section](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Buoyancy).
 
@@ -52,8 +54,8 @@ Taykon is a high-speed amphibious robot that is functional in multiple environme
 - Waste cleaning
 - ...
 
-## 8. Mount
-[Basic guide to mount the robot](https://github.com/Adrimapo/Mecatronica-proyecto/wiki/Mount)
+Below you can see the first test of movement at low speeds:
+
 
 
 ## Closing
