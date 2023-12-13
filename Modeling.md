@@ -200,6 +200,16 @@ However, these were not the only issues; we also observed how challenging it is 
 ### Motor slave
 To transmit the motion of the motor, it was decided to use a link. The initial approach was with a screw, but during the test, the motor broke the link due to friction. Therefore, we decided to alter the design, securing the motor with 4 screws. Additionally, changes were made to the 3D printing parameters.
 
+This was the result of the first test, but thanks to the four screws, the motor was better secured, preventing this from happening:
+
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/a3be18ec-60c5-4c75-8462-70473726a75c" alt="fallo2" height="350">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/c6a1d4df-2b16-4448-91a5-886edf5800e8" alt="fallo3" height="350">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/b5bae4cc-b861-4800-9262-f41071c7cae5" alt="fallo4" height="350">
+</p>
+
+
+
 The selection of screws was quite critical at this point; flat-tipped screws were required to prevent slippage and wear on the motor shaft.
 
 ---
