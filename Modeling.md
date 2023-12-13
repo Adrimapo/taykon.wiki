@@ -239,7 +239,12 @@ The first test broke; it had a 30Â° angle, and although for other reasons, a 45Â
 Later on, this model also ended up breaking because the infill in the printing was not sufficient. However, once a more solid infill was used, the desired result was achieved.
 
 
+---
 
+### Complete robot:
+<p align="center">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/assets/72991324/a7252040-328f-440e-a4cb-2803c7f2e595" alt="Screenshot from 2023-12-13 11-45-39" height="350">
+</p>
 
 ---
 ---
