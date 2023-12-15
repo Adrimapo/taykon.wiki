@@ -24,7 +24,7 @@ The shell is considered the **robot brain covering**. Is the main and central me
 The initial model of the shell was a quadrangular prism. Taking in consider the dimensions of the electronic devices and also the potential future addition of others sensors, we created a model of **100x180x45cm** . The **initial thickness of the walls of this prism were around 10mm**, as we wanted to **ensure the hardness of the shell** in case of some impacts during its movement:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/concepto-inicial.png" alt="Concepto inicial de carcasa" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_shell/concepto-inicial.png" alt="Concepto inicial de carcasa" width="600" height="500">
 </p>
 <p align="center">
   <em>Initial Shell Model</em>
@@ -55,7 +55,7 @@ For the LIPO Battery we must be really carefully that it is correctly fitted som
 This is how it looks like in the initial model the distribution of the electronic devices:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/distribucion-interior.png" alt="Concepto inicial de carcasa" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_shell/distribucion-interior.png" alt="Concepto inicial de carcasa" width="800" height="600">
 </p>
 <p align="center">
   <em>Initial distribution of components</em>
@@ -69,7 +69,7 @@ This **initial model had a total weight of 150g** (without components), that was
 In order to reduce the weight of the shell, We created a new model for the angle configurable system, **reducing the radius of both the rod and the static tube** so it fits better in the lateral walls:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/segunda-version-brazos-reducidos.png" alt="Reduced arms shell model" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_shell/segunda-version-brazos-reducidos.png" alt="Reduced arms shell model" width="800" height="600">
 </p>
 <p align="center">
   <em>Reduced arms model</em>
@@ -82,7 +82,7 @@ During the new design modeling, we also changed the idea of using an **Arduino U
 Here is the final distribution of the shell:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/nueva-dis-int.png" alt="Reduced arms shell model" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_shell/nueva-dis-int.png" alt="Reduced arms shell model" width="800" height="600">
 </p>
 <p align="center">
   <em>Final distribution of components</em>
@@ -95,7 +95,7 @@ After some tests and problems we had with the electronics devices and the adjust
 After this changes, we **reduced 1/3 of the total weight of the shell** (from 150g to 100g). Here is the final aspect of the shell closed:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/final_preview.png" alt="Reduced arms shell model" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_shell/final_preview.png" alt="Reduced arms shell model" width="800" height="600">
 </p>
 <p align="center">
   <em>Final Shell Model</em>
@@ -105,7 +105,7 @@ After this changes, we **reduced 1/3 of the total weight of the shell** (from 15
 In [this directory](https://github.com/Adrimapo/Mecatronica-proyecto/tree/shell/planos) you can find the blueprints with the dimensions of the final shell model, as well as the Arduino Mega case and the Lipo Battery container. For the PDB case we used a free-model we found in thingiverse (see link in bibliograpy):
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/planos-carcasa.png" alt="Shell blueprint" width="800" height="600">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_shell/planos-carcasa.png" alt="Shell blueprint" width="800" height="600">
 </p>
 <p align="center">
   <em>Shell blueprint</em>
