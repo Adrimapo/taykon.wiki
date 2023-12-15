@@ -18,7 +18,7 @@ The physics involved in the motion of the robot are the responsible of the buoya
 The brushless motors have an specific KV and voltage of power that transmits energy to the propellers in order to put them in movement. We can convert the RPM to meters per second to interpret in a better way the linear velocity of the robot depending on the RPM of the propellers, using the formula conversion:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/vel_formula.png" alt="1" width="600" height="100">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/vel_formula.png" alt="1" width="600" height="100">
 </p>
 <p align="center">
   <em>Velocity conversion</em>
@@ -27,7 +27,7 @@ The brushless motors have an specific KV and voltage of power that transmits ene
 Notice that the commanded velocities to the propellers in managed by the motor, using a comfortable range of velocities from a really slow spinning velocity to a really high RPM value:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/velocity_conversion.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/velocity_conversion.png" alt="1" width="600" height="500">
 </p>
 <p align="center">
   <em>Velocity conversion</em>
@@ -40,7 +40,7 @@ Typically, this force vary depending on all the robot specifications (propellers
 pressure difference according to Momentum Theory:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/lift_formula.png" alt="1" width="600" height="200">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/lift_formula.png" alt="1" width="600" height="200">
 </p>
 <p align="center">
   <em>Lift force formula</em>
@@ -49,7 +49,7 @@ pressure difference according to Momentum Theory:
 As the lift force depends on the robot velocity (commanded velocities to the propellers), we can plot this relation in the following figure:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/lift_force.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/lift_force.png" alt="1" width="600" height="500">
 </p>
 <p align="center">
   <em>Lift force related with the robot velocity</em>
@@ -59,7 +59,7 @@ As the lift force depends on the robot velocity (commanded velocities to the pro
 The robot should be able to float in the water even in **rest (propellers do not spin)**. In this case, we have the **gravity force** pushing down the robot to the center of the Earth. This force is given by F(gravity) = m·g, where m is the total mass of the robot and the gravity acceleration, ~9.81m/s². In the other hand, the **buoyancy force** is a force with **contrary direction** to the gravity force. It is given by the formula **F(buoyancy)= rho·V·g**, where rho is the water density (997kg/m³). 
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/buoyancy_formula.png" alt="1" width="600" height="100">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/buoyancy_formula.png" alt="1" width="600" height="100">
 </p>
 <p align="center">
   <em>Buoyancy force</em>
@@ -74,7 +74,7 @@ In other words, **we need to add the same amount of mass of air (or any other ma
 We can plot the buoyancy force value depending on the submerged volume of the robot:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/buoyancy.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/buoyancy.png" alt="1" width="600" height="500">
 </p>
 <p align="center">
   <em>Buoyancy force depending on the robot volume submerged</em>
@@ -88,7 +88,7 @@ Until now, we consider that water density is constant and of value 997kg/m³. Ho
 As future functions of the robot could implicate moving above sea surface or rivers, and different temperature values, we can compute the small error margin depending on this characteristics and find a mid value or equilibrium point:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources/equilibrium_point.png" alt="1" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/physics/resources_buoyancy/equilibrium_point.png" alt="1" width="600" height="500">
 </p>
 <p align="center">
   <em>Equilibrium point of the Buoyancy Force depending on water properties </em>
@@ -107,7 +107,7 @@ In the previous section, we considered that we need between 0.4 and 0.5 liters o
 The floating tanks are a set of **3 cylindrical recipients full of air of 22cm of large and 1.5cm of radius**. Each of the tanks has a capacity of **155.5cm³ of air**, (**466.5cm³ in total**). This tanks are** attached to the robot by a set of 3 semi-circle rings** that are screwed in the 4 side ramped pieces of the shell:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/sujeccion-tanques.png" alt="Tanks fastening model" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_buoyancy/sujeccion-tanques.png" alt="Tanks fastening model" width="600" height="500">
 </p>
 <p align="center">
   <em>Tanks fastening model</em>
@@ -116,7 +116,7 @@ The floating tanks are a set of **3 cylindrical recipients full of air of 22cm o
 The 4 screws are of type M3 and 10mm of large. With this fastening model for the floating tanks, we can easily remove or add it depending if we want our robot to move just in water or just in ground. Here is how the shell looks like with the fastening model and floating tanks:
 
 <p align="center">
-  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources/carcasa-con-tanques.png" alt="Shell with floating tanks" width="600" height="500">
+  <img src="https://github.com/Adrimapo/Mecatronica-proyecto/blob/shell/resources_buoyancy/carcasa-con-tanques.png" alt="Shell with floating tanks" width="600" height="500">
 </p>
 <p align="center">
   <em>Shell with floating tanks</em>
